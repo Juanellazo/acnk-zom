@@ -1,0 +1,18 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos internos / del sistema
+BITACORA.md
+.directory
+.stfolder/
+
+# Companeros de la carpeta scripts/Diagrama ACNK (no van al repo)
+Diagrama ACNK.py
+/vista_previa_gui.png
+/vista_previa_mejoras.png
